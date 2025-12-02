@@ -161,7 +161,7 @@ npm start
 Untuk development dengan auto-reload:
 npm run dev
 
-text
+
 
 ## 📁 Struktur Project
 
@@ -217,7 +217,7 @@ discord-bot-prts/
 └── server.py # Detection server (optional)
 ```
 
-text
+
 
 ## 🔧 Konfigurasi
 
@@ -306,7 +306,7 @@ User: !prts reminde 15:00 | Test
 Bot: ✅ Mungkin Maksud Anda?
 Command reminde 15:00 | Test tidak ditemukan.
 
-text
+
 💡 Saran Command
 `!prts remind`
 📝 Buat reminder baru
@@ -314,7 +314,7 @@ text
 
 📚 Command Lainnya
 Ketik `!prts help` untuk melihat semua command
-text
+
 ```
 ### 3. Delete Reminder
 ```
@@ -411,7 +411,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Your Name**
+**Novriyanto Putra Satir**
 
 - GitHub: [@MrLnzKy](https://github.com/MrLnzKy)
 - Discord: lanzsky
