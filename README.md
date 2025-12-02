@@ -428,16 +428,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Jika ada pertanyaan, bug report, atau feature request:
 
-- 🐛 [Create an Issue](https://github.com/MrLnzKy/discord-bot-prts/issues)
-- 💬 [Discussions](https://github.com/MrLnzKy/discord-bot-prts/discussions)
+- 🐛 [Create an Issue](https://github.com/MrLnzKy/discord-bot/issues)
+- 💬 [Discussions](https://github.com/MrLnzKy/discord-bot/discussions)
 - 📧 Email: lanzaja001@gmail.com
 
 ## 📊 Stats
 
-![GitHub stars](https://img.shields.io/github/stars/MrLnzKy/discord-bot-prts?style=social)
-![GitHub forks](https://img.shields.io/github/forks/MrLnzKy/discord-bot-prts?style=social)
-![GitHub issues](https://img.shields.io/github/issues/MrLnzKy/discord-bot-prts)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/MrLnzKy/discord-bot-prts)
+![GitHub stars](https://img.shields.io/github/stars/MrLnzKy/discord-bot?style=social)
+![GitHub forks](https://img.shields.io/github/forks/MrLnzKy/discord-bot?style=social)
+![GitHub issues](https://img.shields.io/github/issues/MrLnzKy/discord-bot)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/MrLnzKy/discord-bot)
 
 ---
 
