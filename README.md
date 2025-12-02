@@ -52,58 +52,59 @@ Bot Discord multifungsi dengan fitur **smart reminder system**, pencarian Google
 ## 📋 Daftar Command
 
 ### Reminder Commands
-
+```
 !prts remind <waktu> | <pesan> # Buat reminder untuk diri sendiri
 !prts remind <waktu> | <pesan> | @user # Buat reminder untuk user lain
 !prts reminders # Lihat daftar reminder aktif
 !prts remind delete <id> # Hapus reminder berdasarkan ID
-
-text
+```
 
 **Format Waktu:**
-
+```
 - `YYYY-MM-DD HH:mm` - Tanggal dan jam lengkap
   - Contoh: `2025-12-03 14:30`
 - `YYYY-MM-DD` - Tanggal saja, reminder jam 00:00
   - Contoh: `2025-12-05`
 - `HH:mm` - Jam saja, untuk hari yang sama
   - Contoh: `15:00`
+```
 
 **Contoh:**
+```
 !prts remind 2025-12-03 14:30 | Meeting dengan tim
 !prts remind 2025-12-05 | Deadline laporan
 !prts remind 15:00 | Minum obat
 !prts remind 2025-12-03 10:00 | Stand-up meeting | @john
+```
 
-text
 
 ### Search & Utility
-
+```
 !prts search <query> # Cari artikel di Google
 !prts <angka> <operator> <angka> # Kalkulator (contoh: !prts 10 + 5)
 !prts detect # Deteksi objek (upload gambar bersamaan)
-
-text
+```
 
 ### Game Images
-
+```
 !prts ww <nama> # Wuthering Waves build
 !prts pgr <element> <nama> # PGR build
+```
 
 Contoh:
+```
 !prts ww jiyan
 !prts pgr dark bianca
 !prts pgr fire ember
-
-text
+```
 
 ### Help & Info
-
+```
 !prts help # Tampilkan semua command
 !prts help reminder # Help detail reminder
 !prts # Sapa bot
+```
 
-text
 
 ## 🚀 Instalasi
 
@@ -116,22 +117,22 @@ text
 - Python 3.x (opsional, untuk detection server)
 
 ### Step 1: Clone Repository
-
+```
 git clone https://github.com/yourusername/discord-bot-prts.git
 cd discord-bot-prts
+```
 
-text
 
 ### Step 2: Install Dependencies
-
+```
 npm install
+```
 
-text
 
 ### Step 3: Setup Environment Variables
 
 Copy file `.env.example` dan rename menjadi `.env`, lalu isi dengan credentials Anda:
-
+```
 Discord Bot Token
 DISCORD_TOKEN=your_discord_bot_token_here
 
@@ -141,21 +142,21 @@ GOOGLE_CX=your_google_custom_search_cx_here
 
 Detection Server (optional)
 DETECTION_SERVER=http://localhost:5000
-
-text
+```
 
 ### Step 4: Setup Detection Server (Optional)
 
 Jika ingin menggunakan fitur deteksi objek:
+```
 python server.py
-
-text
+```
 
 ### Step 5: Jalankan Bot
 
+```
 npm start
+```
 
-text
 
 Untuk development dengan auto-reload:
 npm run dev
@@ -234,9 +235,9 @@ text
    - ✅ Mention Everyone (untuk tag user di reminder)
 
 **OAuth2 URL Generator:**
+```
 https://discord.com/api/oauth2/authorize?client_id=YOUR_CLIENT_ID&permissions=274878024704&scope=bot
-
-text
+```
 
 ### Google Custom Search Setup
 
@@ -247,7 +248,7 @@ text
 5. Copy CX (Custom Search Engine ID)
 
 ## 📦 Dependencies
-
+```
 {
 "axios": "^1.6.0", // HTTP client
 "cheerio": "^1.0.0-rc.12", // HTML parsing untuk search
@@ -257,20 +258,18 @@ text
 "node-schedule": "^2.1.1", // Job scheduler untuk reminder
 "string-similarity": "^4.0.4" // Fuzzy matching untuk typo detection
 }
-
-text
+```
 
 ## 🛠️ Scripts
-
+```
 npm start # Jalankan bot (production)
 npm run dev # Jalankan dengan nodemon (auto-reload untuk development)
-
-text
+```
 
 ## 📝 Contoh Penggunaan
 
 ### 1. Reminder dengan Auto-Snooze
-
+```
 User: !prts remind 2025-12-03 14:30 | Meeting dengan tim
 
 Bot: ✅ Reminder Berhasil Dibuat
@@ -298,11 +297,10 @@ Meeting dengan tim
 Bot: ✅ REMINDER DIKONFIRMASI
 Meeting dengan tim
 Dikonfirmasi oleh: @User
-
-text
+```
 
 ### 2. Smart Command Suggestion
-
+```
 User: !prts reminde 15:00 | Test
 
 Bot: ✅ Mungkin Maksud Anda?
@@ -317,15 +315,15 @@ text
 📚 Command Lainnya
 Ketik `!prts help` untuk melihat semua command
 text
-
+```
 ### 3. Delete Reminder
-
+```
 User: !prts reminders
 
 Bot: 📋 Daftar Reminder Aktif
 Total: 2 reminder
 
-text
+
 
 1.  Meeting dengan tim [ID: 942463]
     ⏰ 03/12/2025, 14:30:00
@@ -339,8 +337,7 @@ text
 Bot: ✅ Reminder Berhasil Dihapus
 Pesan: Meeting dengan tim
 Waktu: 03/12/2025, 14:30:00
-
-text
+```
 
 ## 🐛 Troubleshooting
 
@@ -416,8 +413,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Your Name**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Discord: YourDiscord#0000
+- GitHub: [@MrLnzKy](https://github.com/MrLnzKy)
+- Discord: lanzsky
 
 ## 🙏 Acknowledgments
 
@@ -431,16 +428,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Jika ada pertanyaan, bug report, atau feature request:
 
-- 🐛 [Create an Issue](https://github.com/yourusername/discord-bot-prts/issues)
-- 💬 [Discussions](https://github.com/yourusername/discord-bot-prts/discussions)
-- 📧 Email: your.email@example.com
+- 🐛 [Create an Issue](https://github.com/MrLnzKy/discord-bot-prts/issues)
+- 💬 [Discussions](https://github.com/MrLnzKy/discord-bot-prts/discussions)
+- 📧 Email: lanzaja001@gmail.com
 
 ## 📊 Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/discord-bot-prts?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/discord-bot-prts?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/discord-bot-prts)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/discord-bot-prts)
+![GitHub stars](https://img.shields.io/github/stars/MrLnzKy/discord-bot-prts?style=social)
+![GitHub forks](https://img.shields.io/github/forks/MrLnzKy/discord-bot-prts?style=social)
+![GitHub issues](https://img.shields.io/github/issues/MrLnzKy/discord-bot-prts)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/MrLnzKy/discord-bot-prts)
 
 ---
 
