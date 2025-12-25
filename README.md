@@ -12,51 +12,57 @@ PRTS (Personalized Resilience Transition System) adalah bot Discord multifungsi 
 ## ✨ Fitur Unggulan
 
 ### 🧠 Priestess AI Core (Natural Language)
+
 - **Natural Interaction**: Berinteraksi dengan PRTS tanpa harus menghafal command kaku.
 - **Personality Driven**: Menggunakan kepribadian "Priestess"—asisten yang tenang, bijak, dan solutif.
 - **Tool Calling**: AI dapat langsung menggunakan tool (Reminder, Search, Kalkulator) berdasarkan permintaan percakapan kamu.
 - **Persistent Memory**: Riwayat percakapan disimpan secara permanen di `src/data/conversations.json`, sehingga ingatan bot tidak hilang saat restart.
 
 ### ⏰ Smart & Persistent Reminder
+
 - **AI-Generated Reminders**: "PRTS, ingetin besok jam 8 pagi beli kopi" — Selesai!
 - **Auto-Snooze**: Jika tidak dikonfirmasi dengan reaction ✅, bot akan mengingatkan kembali setiap 2 menit.
 - **Broadcasting**: Bisa membuatkan reminder untuk orang lain dengan tagging @user.
 
 ### 🛠️ Developer & System Diagnostics
+
 - **Show Memory**: Lihat status penggunaan memori chatbot per channel secara privat.
 - **Live Status**: Pantau uptime bot, penggunaan RAM sistem, hingga sisa kuota (Rate Limit) Groq API secara real-time.
 - **Enhanced Error Alerts**: Notifikasi ganda saat terjadi error—Tag di server dan detail teknis via DM ke Developer.
 
 ### 🌐 Utility & Game Modules
+
 - **Google Search**: Pencarian informasi web dengan ringkasan AI.
 - **Image Detection**: Analisis objek dalam gambar menggunakan Machine Learning.
-- **Game Builds**: Gambar build karakter untuk *Wuthering Waves* (WW) & *Punishing Gray Raven* (PGR).
+- **Game Builds**: Gambar build karakter untuk _Wuthering Waves_ (WW) & _Punishing Gray Raven_ (PGR).
 
 ---
 
 ## 📋 Daftar Command Utama
 
-| Command | Deskripsi | Target |
-| :--- | :--- | :--- |
-| `!prts <pesan>` | Mengobrol/Meminta bantuan natural (Reminder/Search/Hitung) | Publik |
-| `!prts help` | Menu bantuan ringkas dan modern | Publik |
-| `!prts reminders` | Menampilkan daftar reminder aktif | Publik |
-| `!prts remind delete <id>`| Menghapus reminder berdasarkan ID | Publik |
-| `!prts sum` | Merangkum percakapan terakhir di channel | Publik |
-| `!prts clear` | Menghapus ingatan chatbot di channel ini | Developer/Admin |
-| `!prts showMemory` | [RESTRICTED] Diagnostik memori channel (Via DM) | Developer |
-| `!prts showStatus` | [RESTRICTED] Status sistem & Groq API (Via DM) | Developer |
+| Command                    | Deskripsi                                                  | Target          |
+| :------------------------- | :--------------------------------------------------------- | :-------------- |
+| `!prts <pesan>`            | Mengobrol/Meminta bantuan natural (Reminder/Search/Hitung) | Publik          |
+| `!prts help`               | Menu bantuan ringkas dan modern                            | Publik          |
+| `!prts reminders`          | Menampilkan daftar reminder aktif                          | Publik          |
+| `!prts remind delete <id>` | Menghapus reminder berdasarkan ID                          | Publik          |
+| `!prts sum`                | Merangkum percakapan terakhir di channel                   | Publik          |
+| `!prts clear`              | Menghapus ingatan chatbot di channel ini                   | Developer/Admin |
+| `!prts showMemory`         | [RESTRICTED] Diagnostik memori channel (Via DM)            | Developer       |
+| `!prts showStatus`         | [RESTRICTED] Status sistem & Groq API (Via DM)             | Developer       |
 
 ---
 
 ## 🚀 Instalasi Cepat
 
 ### Prerequisites
+
 - Node.js v20.x
 - Groq API Key
 - Google Custom Search API Key
 
 ### Langkah-langkah
+
 1. **Clone & Install**:
    ```bash
    git clone https://github.com/MrlnzKy/discord-bot-prts.git
@@ -81,6 +87,7 @@ PRTS (Personalized Resilience Transition System) adalah bot Discord multifungsi 
 ---
 
 ## 📁 Arsitektur Data & Struktur
+
 ```
 src/
 ├── commands/        # Input routing & logic command
@@ -96,6 +103,7 @@ src/
 ---
 
 ## 🔧 Penanganan Masalah (Troubleshooting)
+
 - **Akses Ditolak**: Pastikan `DEVELOPER_ID` di `.env` sudah sesuai dengan ID Discord kamu untuk memanggil command diagnostik.
 - **AI Tidak Membalas**: Cek sisa kuota (tokens) menggunakan `!prts showStatus`.
 - **Memory Hilang**: Periksa apakah file `conversations.json` memiliki ijin tulis (write permission).
@@ -103,11 +111,14 @@ src/
 ---
 
 ## 🤝 Kontribusi & Lisensi
+
 Project ini berlisensi **MIT**. Kontribusi sangat terbuka melalui Pull Request!
 
 **Author**: Lanzsky (PRTS Project Lead)
+
 - GitHub: [@MrlnzKy](https://github.com/MrlnzKy)
-- Discord:  lanzsky#0000
+- Discord: lanzsky#0000
 
 ---
+
 ⭐ **Star repository ini jika PRTS membantu pekerjaanmu!**
