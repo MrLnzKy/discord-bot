@@ -4,7 +4,8 @@ const stringSimilarity = require("string-similarity");
 const availableCommands = [
   "help",
   "help reminder",
-  "info", // TAMBAHKAN INI
+  "info",
+  "sum",
   "remind",
   "reminders",
   "remind delete",
@@ -19,6 +20,7 @@ const commandDescriptions = {
   help: "Tampilkan daftar command",
   "help reminder": "Help detail reminder",
   info: "Informasi bot dan GitHub", // TAMBAHKAN INI
+  sum: "Summary pesan di channel",
   remind: "Buat reminder baru",
   reminders: "Lihat daftar reminder",
   "remind delete": "Hapus reminder",

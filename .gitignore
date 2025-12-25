@@ -115,17 +115,10 @@ dist
 .DS_Store
 Thumbs.db
 
-# Temporary files
-temp/
-tmp/
-*.tmp
-public/temp/*.png
-public/temp/*.jpg
-public/temp/*.jpeg
-result.png
-
-# Data files (optional - uncomment if you want to ignore)
-# src/data/reminders.json
+# Data files (Private data)
+src/data/reminders.json
+src/data/conversations.json
+public/temp/
 
 # Test files
 test-*.js

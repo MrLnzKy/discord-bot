@@ -3,7 +3,9 @@ const detectionCommand = require("../commands/detection");
 const calculatorCommand = require("../commands/calculator");
 const searchCommand = require("../commands/search");
 const helpCommand = require("../commands/help");
-const infoCommand = require("../commands/info"); // TAMBAHKAN INI
+const infoCommand = require("../commands/info");
+const summaryCommand = require("../commands/summary");
+const chatbotCommand = require("../commands/chatbot");
 const wwCommand = require("../features/image/wwHandler");
 const pgrCommand = require("../features/image/pgrHandler");
 const { EmbedBuilder } = require("discord.js");
@@ -57,6 +59,34 @@ module.exports = async function commandHandler(client, message) {
       return await calculatorCommand.calculate(message, mathMatch);
     }
 
+    // Summary command
+    if (input.toLowerCase().startsWith("sum")) {
+      return await summaryCommand.summarize(message, input);
+    }
+
+    // Clear context/memory command
+    if (input.toLowerCase() === "clear") {
+      return await chatbotCommand.clearContext(message);
+    }
+
+    // Show Memory Diagnostic (Restricted to @lanzsky)
+    if (input.toLowerCase() === "showmemory") {
+      const developerId = process.env.DEVELOPER_ID || "400604664447500290";
+      if (message.author.id !== developerId) {
+        return message.reply("❌ **ERROR: ACCESS DENIED.**\nAnda tidak memiliki otorisasi untuk mengakses modul logistik memori PRTS.");
+      }
+      return await chatbotCommand.showMemory(message);
+    }
+
+    // Show Bot Status (Restricted to @lanzsky)
+    if (input.toLowerCase() === "showstatus") {
+      const developerId = process.env.DEVELOPER_ID || "400604664447500290";
+      if (message.author.id !== developerId) {
+        return message.reply("❌ **ERROR: ACCESS DENIED.**\nAnda tidak memiliki otorisasi untuk mengakses modul status sistem PRTS.");
+      }
+      return await chatbotCommand.showStatus(message);
+    }
+
     // Google search (explicit command)
     if (input.toLowerCase().startsWith("search ")) {
       const query = input.slice(7).trim();
@@ -79,20 +109,29 @@ module.exports = async function commandHandler(client, message) {
     if (input === "") {
       const embed = new EmbedBuilder()
         .setColor("#00A8FF")
-        .setTitle("Halo 👋")
+        .setTitle("Halo, Doctor 👋")
         .setDescription(
-          "Aku aktif dan siap membantu!\n\n" +
-            "• Ketik `!prts help` untuk melihat semua command\n" +
-            "• Ketik `!prts info` untuk informasi bot dan GitHub"
+          "PRTS siap membantu. Kamu bisa langsung mengobrol denganku atau meminta bantuan seperti reminder secara natural.\n\n" +
+          "• Ketik `!prts help` untuk daftar command\n" +
+          "• Ketik `!prts info` untuk informasi bot"
         );
       return message.reply({ embeds: [embed] });
     }
 
-    // Unknown command - Generate smart suggestion
-    const suggestionEmbed = generateSuggestionEmbed(input);
-    return message.reply({ embeds: [suggestionEmbed] });
+    // Fallback to AI Chatbot for natural language
+    return await chatbotCommand.chat(message, input);
   } catch (error) {
     console.error("Command error:", error);
-    return message.reply("❌ Terjadi error saat memproses command.");
+    const developerId = process.env.DEVELOPER_ID || "400604664447500290";
+
+    // Send DM to developer
+    try {
+      const dev = await message.client.users.fetch(developerId);
+      await dev.send(`❌ **PRTS Command Error**\n**User:** ${message.author.tag}\n**Command:** ${message.content}\n**Error:** ${error.message}\n\`\`\`js\n${error.stack.slice(0, 1000)}\n\`\`\``);
+    } catch (dmErr) {
+      console.error("Failed to send error DM to developer:", dmErr);
+    }
+
+    return message.reply(`❌ Terjadi error saat memproses command. <@${developerId}> tolong cek segera.`);
   }
 };

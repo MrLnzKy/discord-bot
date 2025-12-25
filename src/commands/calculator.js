@@ -33,4 +33,18 @@ module.exports = {
 
     return message.reply({ embeds: [embed] });
   },
+
+  calculateSimple(expression) {
+    try {
+      // Basic validation for safety
+      if (!/^[0-9+\-*/\s.()]+$/.test(expression)) {
+        return "Ekspresi tidak valid or mengandung karakter terlarang.";
+      }
+
+      const result = eval(expression); // Safe enough since we regex validated
+      return `Hasil dari ${expression} adalah ${result}`;
+    } catch (error) {
+      return `Gagal menghitung: ${error.message}`;
+    }
+  },
 };
